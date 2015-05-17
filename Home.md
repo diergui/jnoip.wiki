@@ -18,6 +18,7 @@ How to use?
 How to autostart?
 
 In Linux Debian based:
+
 1) Open Terminal and:
 
 2) Go to the Debian config directory:
@@ -27,14 +28,22 @@ In Linux Debian based:
    If doesn't exists then create it:
    $ md autostart
 
+4) Enter in autostart directory: cd autostart
+
 4) Create a file "noip.desktop" with the command:
    $ > noip.desktop
 
+5) Edit noip.desktop file with:
+   $ nano noip.desktop
 
+6) And add this lines:
 
-3) Crear un archivo “noip.desktop” (desde Terminal con “> noip.desktop”)
-4) Contenido del archivo:
-[Desktop Entry]
-Type=Application
-Exec=java -jar /home/cubria/jnoip.jar m
-5) Guardar y reiniciar la PC para probar.
+   [Desktop Entry]
+
+   Type=Application
+
+   Exec=java -jar /home/cubria/jnoip.jar m
+
+7) Press Ctrl+X and Save & Exit.
+
+8) Reboot for test it.
