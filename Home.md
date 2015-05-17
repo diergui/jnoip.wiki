@@ -46,7 +46,7 @@ In Linux Debian based:
 
 `   Type=Application`
 
-`   Exec=java -jar /home/cubria/jnoip.jar m`
+`   Exec=java -jar /home/username/jnoip.jar m`
 
 7) Press `Ctrl+X` and Save & Exit.
 
