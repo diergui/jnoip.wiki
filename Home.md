@@ -3,6 +3,7 @@
 How to use?
 1) Install Java JRE (+1.7) for your operating system.
    https://www.java.com/es/download/
+   In Linux Debian based: sudo apt-get install openjdk-7-jre
 
 2) Place the files "jnoip.jar" and "config.cfg" in the same directory.
 
@@ -12,3 +13,21 @@ How to use?
 
 5) If you add the parameter "m" then JNOIP will start minimized in the taskbar. Example:
    java -jar "path-to-jar/jnoip.jar" m
+
+
+How to autostart?
+
+In Linux Debian based:
+1) Open Terminal and:
+
+1) Go to the Debian config directory:
+   cd /home/username/.config
+2) With "ls" command check if exists "autostart" folder. If doesn't exists then create it:
+   md autostart
+
+3) Crear un archivo “noip.desktop” (desde Terminal con “> noip.desktop”)
+4) Contenido del archivo:
+[Desktop Entry]
+Type=Application
+Exec=java -jar /home/cubria/jnoip.jar m
+5) Guardar y reiniciar la PC para probar.
