@@ -17,7 +17,7 @@
 5) If you add the parameter `m` then JNOIP will start minimized in the taskbar. Example:
    `$ java -jar "path-to-jar/jnoip.jar" m`
 
-
+6) If you set the parameter `s` then JNOIP will start in no-gui mode, like a service. This mode is useful for servers without GUI. The output will be the `jnoip.log` file.
 
 
 **How to autostart?**
