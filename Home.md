@@ -43,7 +43,9 @@ In Linux Debian based:
 6) And add this lines:
 
 `   [Desktop Entry]`
+
 `   Type=Application`
+
 `   Exec=java -jar /home/cubria/jnoip.jar m`
 
 7) Press `Ctrl+X` and Save & Exit.
